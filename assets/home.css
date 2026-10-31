@@ -21,10 +21,12 @@
 html{ scroll-padding-top: 82px; }
 body{
   margin:0;
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-family: "BIZ UDPGothic", "Noto Sans JP", Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic UI", system-ui, sans-serif;
+  font-size:16px;
+  font-weight:500;
   background: var(--bg);
   color: var(--text);
-  line-height:1.7;
+  line-height:1.65;
 }
 a{ color:inherit; }
 .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 20px; }
@@ -510,3 +512,57 @@ footer{
   font-weight:800;
 }
 .footer-grid a:hover{ color: var(--text); }
+
+/* The studio home presents both games before the existing mini-game slot. */
+.studio-home .skip-link {
+  position: fixed; left: 16px; top: 8px; z-index: 100;
+  padding: 10px 18px; border: 2px solid #26715c; border-radius: 10px;
+  background: #fff; transform: translateY(-160%);
+}
+.studio-home .skip-link:focus { transform: translateY(0); }
+.studio-home :focus-visible { outline: 3px solid #26715c; outline-offset: 5px; }
+.studio-home .studio-masthead { margin-bottom: 32px; padding: 16px 0; }
+.studio-home .studio-masthead h1 { font-size: clamp(25px, 3.1vw, 35px); line-height: 1.6; letter-spacing: -.035em; }
+.studio-home .lead { font-size: 16px; line-height: 1.65; max-width: 550px; margin: 12px 0 0; }
+.games-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.games-heading h2 { margin: 0; font-size: 16px; }
+.games-heading > span { font-size: 10px; font-weight: 750; color: #64748b; letter-spacing: .03em; }
+.studio-home .game-card { margin-top: 20px; }
+.studio-home .game-body { padding: 24px; gap: 12px; align-content: center; }
+.studio-home .game-desc { font-size: 16px; line-height: 1.65; }
+.studio-home .game-title { font-size: 25px; line-height: 1.5; letter-spacing: -.025em; }
+.game-label { margin: 0; color: #58686a; font-size: 10px; letter-spacing: .07em; font-weight: 800; line-height: 2; }
+.new-label { display: inline-block; padding: 2px 8px; border-radius: 5px; background: #f4c749; color: #4c3914; margin-right: 8px; font-size: 10px; }
+.studio-home .new-game-card { background: #fffaf0; border-color: #e6dac2; }
+.studio-home .new-game-card .btn.primary { background: #26715c; border-color: #26715c; box-shadow: 0 8px 18px #26715c18; }
+.studio-home .new-game-card .btn.primary:hover { background: #1d5847; }
+.studio-home .btn { white-space: normal; text-align: center; }
+.game-guide-links { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 12px; font-weight: 750; color: #527564; }
+.game-guide-links a { text-underline-offset: 4px; }
+.game-guide-links > span:last-child { flex-basis: 100%; margin-top: 2px; font-size: 10px; color: #6b7280; font-weight: 600; }
+.studio-home .shot { min-height: 0; }
+.studio-home .shot img { object-fit: contain; background: #fff; }
+@media (max-width: 900px) {
+  .studio-home .studio-masthead { gap: 20px; }
+  .studio-home .studio-banner { max-width: 240px; }
+  .studio-home .game-card { grid-template-columns: 1fr 1fr; }
+  .studio-home .game-body { padding: 22px; }
+  .studio-home .shot { border-right: 1px solid var(--line); border-bottom: none; }
+  .studio-home .game-title { font-size: 23px; }
+}
+@media (max-width: 650px) {
+  .studio-home .game-card { grid-template-columns: 1fr; }
+  .studio-home .shot { border-right: none; border-bottom: 1px solid var(--line); }
+  .studio-home .panel { padding: 18px; }
+  .studio-home .game-body { padding: 24px; }
+  .studio-home .game-title { font-size: 25px; }
+  .studio-home .brand { font-size: 14px; gap: 8px; }
+  .studio-home .brand-badge { width: 32px; height: 32px; }
+  .studio-home .nav { gap: 8px; }
+  .studio-home .lang { padding: 4px; gap: 2px; }
+  .studio-home .lang a { padding: 8px; }
+  .games-heading { align-items: flex-start; flex-direction: column; gap: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .studio-home * { transition: none !important; }
+}

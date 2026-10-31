@@ -1,0 +1,6 @@
+# Authoring inputs and local tooling are not part of the GitHub Pages site.
+exclude:
+  - docs
+  - scripts
+  - README.md
+  - .preview

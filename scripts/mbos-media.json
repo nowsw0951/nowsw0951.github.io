@@ -1,0 +1,49 @@
+{
+  "cover": {
+    "ja": "assets/mbos/marketing/cover-ja.png",
+    "en": "assets/mbos/marketing/cover-itch.png"
+  },
+  "screenshots": {
+    "auto-fire": {
+      "ja": "assets/mbos/screenshots/ja/auto-fire.png",
+      "en": "assets/mbos/screenshots/en/auto-fire.png",
+      "label": { "ja": "自動発射モードの操作パネル", "en": "Auto Fire mode control panel" },
+      "alt": {
+        "ja": "自動発射ONの日本語ゲーム画面。左下に自動発射の切り替え、照準・パリィ、左右移動の操作パネルが表示されています。",
+        "en": "Gameplay with Auto Fire ON and English UI. The lower-left panel includes the Auto Fire toggle, aim and parry controls, and left/right movement."
+      },
+      "caption": {
+        "ja": "自動発射ON：画面左下に操作パネルを表示。",
+        "en": "Auto Fire ON — the control panel is at the lower left."
+      }
+    },
+    "gameplay-reference": {
+      "ja": "assets/mbos/reference/gameplay-reference.png",
+      "en": "assets/mbos/screenshots/en/gameplay.png",
+      "label": { "ja": "本編ゲーム画面", "en": "Gameplay screen" },
+      "alt": { "en": "Early gameplay with Michiko, returning balls and the English HUD." },
+      "caption": { "en": "Main gameplay — English UI (sample gameplay)." }
+    },
+    "upgrades-reference": {
+      "ja": "assets/mbos/reference/upgrades-reference.png",
+      "en": "assets/mbos/screenshots/en/bonus.png",
+      "label": { "ja": "りんじボーナス画面", "en": "Bonus choices screen" },
+      "alt": { "en": "English bonus selection with Canned Tuna, Chicken Strip and Fish Cake, plus current body and ball stats." },
+      "caption": { "en": "Bonus selection — English UI (sample gameplay)." }
+    },
+    "shop-reference": {
+      "ja": "assets/mbos/reference/shop-reference.png",
+      "en": "assets/mbos/screenshots/en/shop.png",
+      "label": { "ja": "ショップ画面", "en": "Shop screen" },
+      "alt": { "en": "English shop showing permanent upgrades and an item-detail panel." },
+      "caption": { "en": "Shop — English UI (sample gameplay)." }
+    },
+    "result-test": {
+      "ja": "assets/mbos/screenshots/result-test.png",
+      "en": "assets/mbos/screenshots/en/result.png",
+      "label": { "ja": "勤務終了画面", "en": "Clock-out result screen" },
+      "alt": { "en": "English Clock Out screen showing a tall, narrow triangle Michiko, final body measurements and the pay slip." },
+      "caption": { "en": "Clock Out / shift results — English UI (sample shift results)." }
+    }
+  }
+}

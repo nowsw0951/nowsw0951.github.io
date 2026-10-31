@@ -1,1 +1,6 @@
 /michisuji-presskit/assets/downloads/*.zip
+/.preview/
+__pycache__/
+# Local authoring inputs can contain unpublished game rules and source references.
+/docs/
+/scripts/sync_mbos_update.py
