@@ -1,0 +1,72 @@
+/* The press room uses the same masthead, accent and editorial typography as the studio. */
+.press-shell{width:var(--site)}
+.press-header{background:#ede8dd;padding-bottom:clamp(28px,4vw,60px)}
+.press-crumb{display:flex;align-items:center;gap:12px;font-size:13px;color:#40494e;padding:18px 0 21px}
+.press-crumb a{text-decoration:underline;text-underline-offset:.25em}
+.press-crumb>span:first-of-type{color:#8d7869}
+.press-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:5%;align-items:center}
+.press-kicker{color:var(--red);letter-spacing:.16em;font-size:14px;font-weight:900;margin-bottom:12px}
+.press-hero h1{font-size:clamp(30px,4vw,62px);font-weight:900;letter-spacing:-.042em;text-wrap:balance}
+.press-lead{margin:16px 0 0;font-size:17px;max-width:36ch;line-height:1.65}
+.press-cta{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.press-menu{background:var(--night);color:white}
+.press-menu>div{display:flex;align-items:center;gap:clamp(17px,3.2vw,45px);flex-wrap:wrap}
+.press-menu a{padding:12px 0;font-size:14px;font-weight:700}
+.press-content{padding:clamp(24px,2vw,38px) 0 65px}
+.press-content section{padding:clamp(22px,3.6vw,56px) 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.press-content h2{font-size:clamp(24px,2.7vw,42px);letter-spacing:-.04em;line-height:1.2;font-weight:900;margin-bottom:22px}
+.press-content h3{font-size:clamp(18px,1.8vw,24px)}
+.press-overview{display:grid;gap:5%;grid-template-columns:1fr 1fr;line-height:1.8}
+.press-overview p+p{margin-top:1.05em}
+.press-overview dl{margin:0;line-height:1.5}
+.press-overview dl div{display:grid;grid-template-columns:minmax(30%,11ch) 1fr;align-items:start;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.press-overview dl div:last-child{border-bottom:1px solid var(--line)}
+.press-overview dt{font-weight:800}
+.press-overview dd{margin:0}
+.press-overview dd a{text-decoration:underline;text-underline-offset:.25em}
+.press-overview a .i{width:16px;height:16px}
+.press-label{padding-top:clamp(22px,4.4vw,53px);margin-bottom:14px}
+.press-trailers{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.button.paper{background:transparent;border:1px solid #646762;color:var(--night)}
+.button.paper:hover{background:white;border-color:var(--night)}
+.media-downloads{list-style:none;padding:0;margin:11px 0 0;border-top:1px solid var(--line)}
+.media-downloads li{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line)}
+.media-downloads li strong{display:block}
+.media-downloads li span,.media-note{font-size:13px;color:var(--mute)}
+.media-note{margin-top:9px}
+.asset-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.asset .original{display:block;background:#eae6dc;overflow:hidden}
+.asset img{width:100%;height:auto;max-width:none}
+.asset.caps img{aspect-ratio:16/9;object-fit:contain}
+.asset.transparent img{padding:clamp(9px,2.2vw,32px)}
+.asset .original:hover img{opacity:.86}
+.asset figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;column-gap:9px;row-gap:3px;padding-block:8px 12px;border-bottom:1px solid var(--line);font-size:14px}
+.save{display:flex;align-items:center;gap:4px;color:#434b54;font-size:12px}
+.save:hover{text-decoration:underline}
+.save .i{width:18px;height:18px}
+.press-content section.press-contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:4.5%}
+.press-contact p{margin-bottom:14px}
+@media(max-width:740px){
+  .press-hero,.press-overview,.press-content section.press-contact{grid-template-columns:1fr;gap:20px}
+  .press-hero figure{max-width:630px}
+  .press-hero h1{text-wrap:initial}
+  .press-lead{margin-top:11px}
+  .press-cta{margin-top:18px}
+  .press-kicker{margin-bottom:7px}
+  .press-content section.press-contact{gap:0}
+}
+@media(max-width:500px){
+  .press-menu a{font-size:12px}
+  .press-lead{font-size:15px}
+  .press-overview{line-height:1.75}
+  .press-overview p{font-size:15px}
+  .asset-grid{grid-template-columns:1fr;gap:18px}
+  .press-content{padding-bottom:40px}
+  .media-downloads strong{font-size:14px}
+  .media-downloads li{gap:9px}
+}
+
+.michi-sub{display:block;font-size:.76em;white-space:nowrap;margin-top:5px}
+.inline-keep{white-space:nowrap}
+.screenshot-note{margin:-8px 0 11px}
+.press-hero h1{overflow-wrap:normal}
