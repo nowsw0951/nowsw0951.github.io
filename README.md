@@ -12,7 +12,10 @@ YuruPuz Studioのゲームを紹介する、GitHub Pages向けの静的サイト
 | ミチコ：紹介・遊び方 | `/mbos/` | `/jp/mbos/` |
 | ミチコ：アイテムガイド | `/mbos/guide/` | `/jp/mbos/guide/` |
 | ミチコ：攻略ヒント | `/mbos/tips/` | `/jp/mbos/tips/` |
-| みちすじパズル：プレスキット | `/michisuji-presskit/` | 英語ページを共用 |
+| みちすじパズル：作品紹介 | `/michisuji/` | `/jp/michisuji/` |
+| みちすじパズル：プレスキット | `/michisuji-presskit/` | `/jp/michisuji-presskit/` |
+
+みちすじパズルの表示用WebP・MP4は `assets/michisuji/` に、掲載用の原寸画像・GIF・フルHD映像・紹介文は `michisuji-presskit/assets/` にあります。一括ZIPには同じ画像・GIF・テキストと、日英西の720p映像を収録しています。更新時はZIP本体と日英のリンク、容量表記、`.gitignore` の対象ファイルを合わせて変更してください。
 
 ## ローカルで確認
 

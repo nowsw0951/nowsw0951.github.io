@@ -3,13 +3,13 @@
   <url>
     <loc>https://nowsw0951.github.io/</loc>
     <priority>1.0</priority>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>hourly</changefreq>
   </url>
   <url>
     <loc>https://nowsw0951.github.io/jp/</loc>
     <priority>0.9</priority>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>hourly</changefreq>
   </url>
   <url>
@@ -33,7 +33,7 @@
   <url>
     <loc>https://nowsw0951.github.io/michisuji-presskit/</loc>
     <priority>0.8</priority>
-    <lastmod>2026-08-09T00:00:00+09:00</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -80,7 +80,9 @@
   </url>
   <url><loc>https://nowsw0951.github.io/gravity-wants-me-home/</loc><lastmod>2026-12-16</lastmod><priority>0.9</priority></url>
   <url><loc>https://nowsw0951.github.io/jp/gravity-wants-me-home/</loc><lastmod>2026-12-16</lastmod><priority>0.9</priority></url>
-  <url><loc>https://nowsw0951.github.io/jp/michisuji-presskit/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
+  <url><loc>https://nowsw0951.github.io/jp/michisuji-presskit/</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://nowsw0951.github.io/jp/gravity-wants-me-home/press/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://nowsw0951.github.io/gravity-wants-me-home/press/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
+  <url><loc>https://nowsw0951.github.io/michisuji/</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://nowsw0951.github.io/jp/michisuji/</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
 </urlset>

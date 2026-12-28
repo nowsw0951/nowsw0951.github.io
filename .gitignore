@@ -1,4 +1,5 @@
 /michisuji-presskit/assets/downloads/*.zip
+!/michisuji-presskit/assets/downloads/MichiSuji-PressKit-v1.1.0.zip
 /.preview/
 __pycache__/
 # Local authoring inputs can contain unpublished game rules and source references.

@@ -1,75 +1,21 @@
-Localized Descriptions
+日本語
+みちすじパズル ～みちコネ～
 
-==============================
-Japanese
-==============================
+箱ネコのミチコを操作して、ブロックを半マスずつ押し、スタートからゴールまで光をつなぐ3Dロジックパズル。手作りの全102面で、自分だけの解き方を見つけよう。
 
-Short Description:
+半マスずらしてできたすき間を通れば、反対側からブロックを押せるかも。光がつながると、ミチコがその上を走ってゴールへ。21面に登場するおさかなの上に光を通してクリアすれば、ミチコが頭にのせて運びます。少ない手数で金メダルとおさかなを一緒に狙えます。
 
-『みちすじパズル ～みちコネ～』は、小さな猫を動かしてリレーブロックを押し、スタートからゴールまで光の道をつなぐ3Dロジックパズルです。
+v1.1.0では、1手戻すと手数も戻り、最初からやり直すと0手に。肉球ボタンを押している間は、ブロックを置くと光がつながる床が光ります。全102面に「もじヒント」を用意。キーボードや十字キーの長押し、左スティックでの連続移動にも対応しました。
 
-決まった答えはありません。
-光がゴールまで届けば、それがあなたの解答です。
+無料体験版は通常9面と「うでだめし」3面の全12面。Steam、itch.io、unityroomで配信中。unityroom版はランキングに対応しています。
 
+Español
+Michi-Suji Puzzle: Michi Connect
 
-Long Description:
+Guía a Michiko, una gatita con forma de caja, y empuja bloques de media casilla en media casilla para llevar la luz desde la salida hasta la meta. Descubre tus propias soluciones en 102 puzles de lógica en 3D diseñados a mano.
 
-『みちすじパズル ～みちコネ～』は、光が届く場所を見つけて、リレーブロックを動かし、スタートからゴールまで光の道をつなぐ3Dロジックパズルです。
+Basta con mover un bloque media casilla para abrir un hueco por el que Michiko pueda pasar y empujarlo desde el otro lado. Cuando la luz llegue a la meta, Michiko recorrerá el camino que has creado. Hay peces en 21 niveles. Haz que la luz pase por encima de un pez y completa el nivel para atraparlo. ¿Podrás conseguir también la medalla de oro?
 
-小さな猫を動かして、ブロックを押し、光がつながる場所を探しましょう。
+En la versión 1.1.0, al deshacer un movimiento también retrocede el contador. Al reiniciar, vuelve a cero. Mantén pulsado el botón de la huella para ver dónde colocar un bloque para conectar la luz. Los 102 niveles cuentan con pistas de texto. Mantén pulsada una dirección en el teclado o en la cruceta, o inclina la palanca izquierda para caminar de forma continua.
 
-決まった答えはありません。
-光がゴールまで届けば、それがあなたの解答です。
-
-素早い操作や反射神経を求めるゲームではありません。
-落ち着いて盤面を観察し、「どう動かせば光がつながるか」を考えることが大切です。
-
-製品版には100以上の手作りパズルを収録予定です。
-テキストヒント、画像ヒント、Retry、Undo、少ない手数でのメダル挑戦など、じっくり試行錯誤しながら遊べる要素を用意しています。
-
-
-Streaming Policy:
-
-『みちすじパズル ～みちコネ～』のプレイ動画、実況動画、レビュー動画、ライブ配信、収益化動画の投稿は、個人・法人を問わず事前連絡なしで可能です。
-
-動画説明欄などにSteamストアページへのリンクを掲載していただけると嬉しいです。
-
-誹謗中傷、違法行為、公序良俗に反する内容での使用はご遠慮ください。
-
-
-==============================
-Spanish
-==============================
-
-Short Description:
-
-Michi-Suji Puzzle es un puzle lógico en 3D donde mueves bloques de relevo para conectar un camino de luz desde el inicio hasta la meta.
-
-No hay una única respuesta fija.
-Si la luz llega a la meta, esa es tu solución.
-
-
-Long Description:
-
-Michi-Suji Puzzle – Michi Connect es un puzle lógico en 3D donde encuentras hasta dónde puede llegar la luz.
-
-Mueve a un pequeño gato, empuja bloques de relevo y conecta un camino de luz desde el inicio hasta la meta.
-
-No hay una única respuesta fija.
-Si la luz llega a la meta, esa es tu solución.
-
-Este no es un juego de reflejos ni de acciones rápidas.
-Tómate tu tiempo, observa el tablero con calma y piensa cómo mover los bloques para conectar la luz.
-
-La versión completa incluye más de 100 puzles hechos a mano, pistas opcionales con texto e imágenes, funciones de reintento y deshacer, y desafíos de medallas para quienes quieran resolver cada fase con menos movimientos.
-
-Michi-Suji Puzzle está diseñado para jugadores que disfrutan de puzles tranquilos y reflexivos, y de ese momento satisfactorio en el que todo finalmente se conecta.
-
-
-Streaming Policy:
-
-Se permite publicar vídeos, reseñas, gameplays, retransmisiones en directo y contenido monetizado usando imágenes de Michi-Suji Puzzle – Michi Connect sin necesidad de permiso previo.
-
-Le agradeceríamos que incluyera un enlace a la página de Steam en la descripción del vídeo.
-
-Por favor, evite contenidos difamatorios, ilegales, ofensivos o inapropiados.
+La demo gratuita incluye 9 niveles principales y 3 retos opcionales. Está disponible en Steam, itch.io y unityroom. La versión de unityroom incluye clasificaciones.

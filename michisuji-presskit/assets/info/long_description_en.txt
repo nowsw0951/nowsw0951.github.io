@@ -1,13 +1,9 @@
-Michi-Suji Puzzle – Michi Connect is a cozy 3D logic puzzle game about finding where the light can reach.
+Guide Michiko, a box-shaped cat, and push blocks half a tile at a time to connect a path of light from start to goal. Find your own solutions to 102 handcrafted 3D puzzles.
 
-Move a small cat, push relay blocks, and connect a path of light from start to goal. The rules are simple: place the relay blocks close enough for the light to travel onward, and guide the light all the way to the goal.
+A block is in the way. Push it half a tile and a gap opens up just wide enough for Michiko to slip through. Now you can push from the other side. When the light reaches the goal, watch Michiko follow the path you made.
 
-There is no single fixed answer. If the light reaches the goal, that is your solution.
+Try a new route through a familiar puzzle. Fish appear in 21 stages, and you can catch one and earn a gold medal on the same run. Just send the light over the fish and finish the puzzle in as few moves as you can.
 
-The game is not about quick reactions or fast controls. Take your time, observe the board carefully, and think about how to move the blocks so the light connects.
+Version 1.1.0 makes experimenting easier. Undo a push to roll back your move count or reset the board to start at zero. Hold the paw button to see where a block would connect the light. Every stage has a text hint, and you can take as long as you like.
 
-As the game progresses, new mechanics are introduced gradually, including different block types, slopes, movement restrictions, and more complex stage layouts.
-
-The Steam release includes 100+ handcrafted puzzles, optional text and image hints, Retry and Undo features, and medal challenges for players who want to solve each stage in fewer moves.
-
-Michi-Suji Puzzle is designed for players who enjoy quiet, thoughtful puzzle games and the satisfying moment when everything finally connects.
+The free demo includes nine main stages and three optional challenges. Clear Stage 9 to unlock all three.

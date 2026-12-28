@@ -1,0 +1,90 @@
+/* Michi Connect uses the studio's navigation, type and buttons. */
+.michi-art { position:relative; background:#2079de; overflow:hidden }
+.michi-art picture img { aspect-ratio:3840/1240 }
+.michi-logo { position:absolute; width:35%; top:55%; left:-2%; transform:translateY(-50%) }
+.michi-logo:lang(en) { width:28%; left:1.5% }
+.michi-body { width:var(--site) }
+.michi-body section, .michi-end { padding-block:clamp(32px,4.2vw,66px); border-bottom:1px solid var(--line) }
+.michi-body h2 { font-size:clamp(26px,2.65vw,41px); letter-spacing:-.04em; margin-bottom:16px; text-wrap:balance }
+.michi-body .tag { margin-bottom:14px }
+.michi-body p:not(.tag) { line-height:1.85; text-wrap:pretty }
+.michi-intro, .michi-body #demo { display:grid; grid-template-columns: 41fr 54fr; align-items:center; gap:5% }
+.michi-intro h2 { font-size:clamp(32px,3.55vw,56px); line-height:1.18 }
+.michi-intro .launch-links { margin:23px 0 16px }
+.michi-intro figcaption, .michi-body .rank { font-size:14px; color:var(--mute); margin-top:10px }
+.trailer, .clip { width:100%; display:block; height:auto; background:var(--night); aspect-ratio:16/9; object-fit:contain }
+.trailer { cursor:pointer }
+.michi-puzzles p { max-width:50em }
+.boards { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4%; margin-top:25px }
+.boards a:hover { opacity:.85 }
+.updates { display:grid; grid-template-columns:1fr 1fr; gap:38px 4%; margin-top:30px }
+.updates article { min-width:0 }
+.updates article:nth-child(-n+4) video { aspect-ratio:10/3 }
+.updates h3 { margin:18px 0 8px; font-size:clamp(19px,1.65vw,25px); text-wrap:balance }
+.text-link { display:inline-flex; align-items:center; gap:4px; text-decoration:underline; text-underline-offset:4px }
+.text-link .i { width:18px }
+.michi-body #demo { grid-template-columns:45fr 50fr }
+.platforms { margin-top:20px; border-top:1px solid var(--line) }
+.platforms a { display:grid; grid-template-columns:6em 1fr auto; gap:10px; padding:13px 0; align-items:center; border-bottom:1px solid var(--line) }
+.platforms a:hover { color:var(--red) }
+.platforms span { font-size:14px }
+.michi-end { display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center; font-size:14px; border-bottom:none }
+.press .films { margin-top:16px }
+.films figcaption { margin-top:10px }
+.versions { display:flex; flex-wrap:wrap; gap:0 16px }
+.versions a { min-height:40px; text-decoration:underline; text-underline-offset:3px }
+.press .dark .original { background:var(--night) }
+.press .asset.caps img { padding:8px }
+.press .asset.transparent img { padding:6% }
+.press .asset .save { min-height:32px }
+.press .press-cta .button { white-space:normal }
+@media (max-width:900px) {
+  .michi-intro,.michi-body #demo { grid-template-columns:1fr 1fr; gap:4% }
+  .michi-intro .button { font-size:13px; padding-inline:10px; gap:6px }
+}
+@media (max-width:760px) {
+  .michi-intro, .michi-body #demo, .updates { grid-template-columns:1fr; gap:26px }
+  .michi-body p:not(.tag) { font-size:15px }
+  .michi-body .rank { font-size:13px }
+  .michi-body .tag { font-size:12px; margin-bottom:10px }
+  .michi-intro .launch-links { margin:18px 0 12px }
+  .michi-intro figcaption { font-size:12px; margin-top:6px }
+  .updates h3 { margin-top:12px }
+  .michi-body #demo img { max-width:480px; margin:auto }
+  .platforms a { grid-template-columns:1fr auto; gap:3px }
+  .platforms .i { grid-column:2; grid-row:1/3 }
+  .platforms span { grid-column:1; font-size:13px }
+  .michi-end .button { font-size:13px; padding-inline:9px; gap:5px }
+}
+@media (max-width:680px) {
+  .michi-art picture img { aspect-ratio:1232/706 }
+  .michi-logo, .michi-logo:lang(en) { clip-path:inset(50%); width:1px; height:1px }
+  .boards { grid-template-columns:1fr 1fr; gap:10px }
+  .boards a:first-child { grid-column:1/-1 }
+  .press .press-crumb { gap:7px; font-size:12px }
+  .press .press-menu>div { gap:12px }
+}
+@media (max-width:360px) {
+  .michi-body .button { font-size:12px; padding-inline:7px; gap:4px }
+  .press .press-menu>div { gap:9px }
+}
+
+.player { position:relative }
+.play-toggle {
+  display:grid; place-items:center; position:absolute; top:10px; right:10px;
+  width:40px; height:40px; border:1px solid white; border-radius:50%;
+  background:rgb(16 27 42 / 82%); color:white; cursor:pointer;
+}
+.play-toggle:hover { background:var(--red) }
+.play-toggle:focus-visible { outline:3px solid white; outline-offset:3px }
+.play-toggle::before { content:""; border:solid transparent; border-width:7px 0 7px 11px; border-left-color:currentColor; margin-left:3px }
+.play-toggle.playing::before { border:solid currentColor; border-width:0 4px; width:5px; height:14px; margin:0; box-sizing:content-box }
+.trailer + .play-toggle { inset:50% auto auto 50%; transform:translate(-50%,-50%); width:60px; height:60px }
+.trailer + .play-toggle::before { border-width:10px 0 10px 16px }
+.michi-body h2:lang(ja) { text-wrap:wrap }
+@media (max-width:680px) {
+  .michi-body h2 span { display:block }
+  .michi-body .michi-puzzles h2 { font-size:clamp(21px,6.5vw,26px) }
+  .michi-end p span { display:block }
+  .clip + .play-toggle { top:4px; right:4px; width:34px; height:34px }
+}

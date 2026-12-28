@@ -1,3 +1,1 @@
-Michi-Suji Puzzle is a cozy 3D logic puzzle game where you move relay blocks to connect a path of light from start to goal.
-
-There is no single fixed answer. If the light reaches the goal, that is your solution.
+Guide Michiko, a box-shaped cat, and push blocks half a tile at a time to connect a path of light from start to goal. Find your own solutions to 102 handcrafted 3D puzzles.

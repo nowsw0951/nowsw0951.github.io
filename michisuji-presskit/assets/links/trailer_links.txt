@@ -1,22 +1,24 @@
-Michi-Suji Puzzle – Michi Connect
-Trailer Links
+Michi-Suji Puzzle: Michi Connect v1.1.0
 
-Official Trailer - English:
-https://youtu.be/rfwEnYI6iBs
+Full HD trailers (MP4)
 
-Official Trailer - Japanese:
-https://youtu.be/cEq02aAM0Vc
+Game trailer (jp)
+https://nowsw0951.github.io/michisuji-presskit\assets/videos/main-jp.mp4
 
-Official Trailer - Spanish:
-https://youtu.be/Dn5f0BBOxQg
+Game trailer (en)
+https://nowsw0951.github.io/michisuji-presskit\assets/videos/main-en.mp4
 
-Steam Store:
-https://store.steampowered.com/app/4443340/
+Game trailer (es)
+https://nowsw0951.github.io/michisuji-presskit\assets/videos/main-es.mp4
 
-Press Kit Page:
+Update trailer (jp)
+https://nowsw0951.github.io/michisuji-presskit\assets/videos/update-jp.mp4
+
+Update trailer (en)
+https://nowsw0951.github.io/michisuji-presskit\assets/videos/update-en.mp4
+
+Update trailer (es)
+https://nowsw0951.github.io/michisuji-presskit\assets/videos/update-es.mp4
+
+The ZIP includes 720p copies in Japanese, English and Spanish.
 https://nowsw0951.github.io/michisuji-presskit/
-
-Note:
-The English trailer may be included in this press kit ZIP if file size allows.
-Japanese and Spanish trailers are provided as links to keep the ZIP file lightweight.
-

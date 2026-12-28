@@ -35,3 +35,14 @@ Video / Streaming Policy:
 Videos, livestreams, and monetized content using gameplay footage from Michi-Suji Puzzle – Michi Connect are allowed without prior permission.
 
 We would appreciate it if you include a link to the Steam store page in the video description.
+
+Game overview (v1.1.0)
+https://nowsw0951.github.io/michisuji/
+https://nowsw0951.github.io/jp/michisuji/
+https://nowsw0951.github.io/jp/michisuji-presskit/
+https://store.steampowered.com/news/app/4443340/view/617719704881990557
+
+Free demo (12 stages)
+https://store.steampowered.com/app/4453330/
+https://yurupuz.itch.io/michi-suji-puzzle-demo
+https://unityroom.com/games/michi-suji-puzzle

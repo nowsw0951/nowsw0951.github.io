@@ -1,12 +1,8 @@
-Key Features
-
-- Connect a path of light from start to goal
-- Move relay blocks and find your own solution
-- No single fixed answer
-- 100+ handcrafted puzzles
-- Optional text and image hints
-- Retry and Undo features for easy trial and error
-- Medal challenges for solving stages in fewer moves
-- New mechanics are introduced gradually
-- Cozy low-poly 3D visuals
-- Supports Japanese, English, and Spanish
+• Push blocks in half-tile steps to open gaps and redirect the light. Many puzzles have more than one solution.
+• Solve 102 handcrafted puzzles with optional text hints in every stage and image hints when you need them.
+• Catch fish in 21 stages by routing light over them and reaching the goal. Aim for gold and a fish in the same run.
+• Watch Michiko run along the finished path, carrying any fish you caught on her head.
+• Undo restores the previous move count. Reset returns it to zero.
+• Hold the paw button, Space or RT to highlight tiles where a block would connect the light.
+• Use the keyboard, D-pad or left stick. Hold a direction to walk continuously and pause before pushing a block.
+• Try 12 free stages on Steam, itch.io or unityroom. Clear Stage 9 to unlock the three optional challenges. The unityroom version includes leaderboards.
