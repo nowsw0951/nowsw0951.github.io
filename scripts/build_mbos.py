@@ -252,8 +252,8 @@ def document(lang, kind, title, description, body):
   <meta name="twitter:description" content="{esc(description)}">
   <meta name="twitter:image" content="{ORIGIN}{cover['path']}">
   <meta name="theme-color" content="#fff9eb">
-  <link rel="icon" href="/assets/YuruPuzStudio_Logo_black.png">
-  <link rel="apple-touch-icon" href="/assets/YuruPuzStudio_Logo_black.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png?v=yurupuz">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=yurupuz">
   <link rel="stylesheet" href="/assets/home.css">
   <link rel="stylesheet" href="/assets/mbos.css">
   <script src="/assets/mbos.js" defer></script>
